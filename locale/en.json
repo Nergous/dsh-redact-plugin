@@ -1,0 +1,1 @@
+{ "meta": { "title": "Redact secrets", "description": "Masks passwords, logins, tokens, API keys, private keys and IP addresses in model requests with reversible placeholders before anything is sent." } }

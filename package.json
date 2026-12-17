@@ -1,0 +1,49 @@
+{
+  "name": "@nergous/dsh-redact",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin: masks passwords, logins, tokens, API keys, private keys and IP addresses in model requests with reversible placeholders",
+  "license": "MIT",
+  "author": "Nergous",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nergous/dsh-redact-plugin.git"
+  },
+  "homepage": "https://github.com/Nergous/dsh-redact-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/Nergous/dsh-redact-plugin/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "lib/*.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "README.ru.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "privacy",
+    "redaction",
+    "secrets"
+  ]
+}
